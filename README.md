@@ -25,4 +25,4 @@ Next.js (App Router), React 18
 CSS variables for theming
 Netlify-ready
 
-#Check it out - https://ztaskmanager.netlify.app
+Check it out - https://ztaskmanager.netlify.app

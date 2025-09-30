@@ -24,3 +24,5 @@ Next.js (App Router), React 18
 @hello-pangea/dnd (drag & drop)
 CSS variables for theming
 Netlify-ready
+
+#Check it out - https://ztaskmanager.netlify.app
